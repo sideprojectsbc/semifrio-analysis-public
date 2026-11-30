@@ -1,0 +1,54 @@
+﻿seconds,time,starter,overlapped,overlap_s,context,confidence,starter_conf,overlapped_conf
+441.9,7:22,Maria Nobre,Maria Castello Branco,0.59,,62,62,100
+552.08,9:12,Maria Nobre,Pedro Brinca,0.96,,67,67,100
+554.11,9:14,Maria Castello Branco,Maria Nobre,0.98,,52,52,67
+666.48,11:06,Miguel Santos Carrapatoso,Pedro Brinca,1.55,,54,54,100
+797.39,13:17,Pedro Brinca,Miguel Santos Carrapatoso,0.57,,97,100,97
+800.83,13:21,Miguel Santos Carrapatoso,Pedro Brinca,1.01,,100,100,100
+832.68,13:53,Pedro Brinca,Miguel Santos Carrapatoso,0.67,,63,63,100
+879.73,14:40,Maria Nobre,Miguel Santos Carrapatoso,1.0,,41,65,41
+901.8,15:02,Maria Nobre,Miguel Santos Carrapatoso,0.4,,100,100,100
+919.3,15:19,Maria Nobre,Miguel Santos Carrapatoso,1.0,,61,61,93
+1001.41,16:41,Maria Nobre,Pedro Brinca,0.37,,91,91,100
+1058.85,17:39,Maria Nobre,Pedro Brinca,1.37,,51,51,56
+1124.09,18:44,Pedro Brinca,Luís Aguiar-Conraria,0.39,,100,100,100
+1384.62,23:05,Maria Nobre,Maria Castello Branco,0.78,,58,58,100
+1452.93,24:13,Maria Nobre,Maria Castello Branco,1.03,,82,82,100
+1501.79,25:02,Maria Nobre,Maria Castello Branco,0.34,,69,69,100
+1580.61,26:21,Pedro Brinca,Miguel Santos Carrapatoso,0.54,,86,86,99
+1605.97,26:46,Miguel Santos Carrapatoso,Pedro Brinca,1.0,,48,48,71
+1607.71,26:48,Pedro Brinca,Miguel Santos Carrapatoso,1.3,,48,93,48
+1630.29,27:10,Miguel Santos Carrapatoso,Pedro Brinca,0.67,,10,10,100
+1634.32,27:14,Pedro Brinca,Miguel Santos Carrapatoso,0.81,,22,99,22
+1646.48,27:26,Miguel Santos Carrapatoso,Maria Nobre,0.69,,57,86,57
+1650.41,27:30,Pedro Brinca,Miguel Santos Carrapatoso,2.53,,30,77,30
+1663.03,27:43,Pedro Brinca,Miguel Santos Carrapatoso,1.3,,25,68,25
+1756.11,29:16,Maria Nobre,Miguel Santos Carrapatoso,0.78,,88,100,88
+1788.65,29:49,Maria Castello Branco,Miguel Santos Carrapatoso,1.05,,97,97,100
+1860.41,31:00,Maria Nobre,Pedro Brinca,0.37,,49,49,94
+1873.04,31:13,Miguel Santos Carrapatoso,Pedro Brinca,0.64,,17,100,17
+1936.56,32:17,Maria Castello Branco,Maria Nobre,0.44,,57,57,95
+1962.49,32:42,Luís Aguiar-Conraria,Maria Nobre,0.59,,56,56,63
+2032.37,33:52,Maria Nobre,Luís Aguiar-Conraria,1.47,,98,98,100
+2166.01,36:06,Maria Nobre,Maria Castello Branco,0.39,,63,63,100
+2247.09,37:27,Maria Nobre,Miguel Santos Carrapatoso,0.88,,100,100,100
+2275.89,37:56,Maria Nobre,Miguel Santos Carrapatoso,1.06,,88,88,100
+2277.99,37:58,Miguel Santos Carrapatoso,Maria Nobre,2.82,,88,99,88
+2323.21,38:43,Maria Nobre,Pedro Brinca,0.52,,4,4,100
+2325.96,38:46,Pedro Brinca,Maria Nobre,1.05,,4,100,4
+2349.52,39:10,Maria Castello Branco,Pedro Brinca,0.83,,82,82,100
+2364.49,39:24,Maria Nobre,Maria Castello Branco,0.49,,63,63,73
+2369.87,39:30,Maria Castello Branco,Pedro Brinca,3.29,,48,48,100
+2393.77,39:54,Maria Castello Branco,Pedro Brinca,2.21,,63,63,100
+2398.69,39:59,Miguel Santos Carrapatoso,Maria Castello Branco,2.28,,33,58,33
+2403.03,40:03,Pedro Brinca,Maria Castello Branco,1.74,,6,6,33
+2410.11,40:10,Pedro Brinca,Miguel Santos Carrapatoso,1.5,,42,56,42
+2411.61,40:12,Maria Castello Branco,Miguel Santos Carrapatoso,0.5,,44,80,44
+2421.43,40:21,Maria Nobre,Maria Castello Branco,4.2,,60,60,80
+2656.21,44:16,Maria Nobre,Luís Aguiar-Conraria,0.34,,100,100,100
+2660.11,44:20,Luís Aguiar-Conraria,Maria Nobre,0.54,,76,88,76
+2729.73,45:30,Miguel Santos Carrapatoso,Pedro Brinca,0.3,,90,100,90
+2796.22,46:36,Maria Nobre,Luís Aguiar-Conraria,0.66,,32,32,100
+2852.04,47:32,Maria Nobre,Luís Aguiar-Conraria,1.38,,62,62,100
+2940.87,49:01,Maria Nobre,Pedro Brinca,0.71,,4,4,100
+2943.08,49:03,Maria Castello Branco,Maria Nobre,1.18,,4,72,4

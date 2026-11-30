@@ -10,16 +10,16 @@ const modWhere = (f, p = '') => (f.noMod ? `AND ${p}starter <> ${sqlString(MOD)}
 // 1. One row per episode, always in two parts: overlaps between panelists, and overlaps in which the moderator takes
 //    part (on either side). `per_10min_*` = per 10 minutes of the episode (its clock length, not talking time).
 export const episodesSql = () => `
-SELECT e.episode, e.length_min,
+SELECT e.episode, e.length_min, e.rate_min,
        COUNT(o.seconds) FILTER (WHERE o.starter <> ${sqlString(MOD)} AND o.overlapped <> ${sqlString(MOD)})::INTEGER AS n_panel,
        COUNT(o.seconds) FILTER (WHERE o.starter = ${sqlString(MOD)} OR o.overlapped = ${sqlString(MOD)})::INTEGER   AS n_mod,
-       ROUND(COUNT(o.seconds) FILTER (WHERE o.starter <> ${sqlString(MOD)} AND o.overlapped <> ${sqlString(MOD)}) / e.length_min * 10, 1) AS per_10min_panel,
-       ROUND(COUNT(o.seconds) FILTER (WHERE o.starter = ${sqlString(MOD)} OR o.overlapped = ${sqlString(MOD)}) / e.length_min * 10, 1)   AS per_10min_mod,
-       ROUND(COUNT(o.seconds) / e.length_min * 10, 1)                                                                              AS per_10min_all,
+       ROUND(COUNT(o.seconds) FILTER (WHERE o.starter <> ${sqlString(MOD)} AND o.overlapped <> ${sqlString(MOD)}) / e.rate_min * 10, 1) AS per_10min_panel,
+       ROUND(COUNT(o.seconds) FILTER (WHERE o.starter = ${sqlString(MOD)} OR o.overlapped = ${sqlString(MOD)}) / e.rate_min * 10, 1)   AS per_10min_mod,
+       ROUND(COUNT(o.seconds) / e.rate_min * 10, 1)                                                                              AS per_10min_all,
        ROUND(COALESCE(SUM(o.overlap_s) FILTER (WHERE o.starter <> ${sqlString(MOD)} AND o.overlapped <> ${sqlString(MOD)}), 0))::INTEGER AS seconds_panel
 FROM episodes e
 LEFT JOIN overlap_events o ON o.episode = e.episode
-GROUP BY e.episode, e.length_min
+GROUP BY e.episode, e.length_min, e.rate_min
 ORDER BY e.episode;`;
 
 // 2. One row per person: minutes spoken, overlaps they started / suffered, and both per 10 min of their speaking.

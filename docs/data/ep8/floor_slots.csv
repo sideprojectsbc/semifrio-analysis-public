@@ -1,0 +1,21 @@
+﻿topic,owner,start,floor_end,end,floor_s,owner_speech_s,name_check,kind,handoff,start_s,floor_end_s,end_s
+Luís Montenegro,Miguel Santos Carrapatoso,0:54,2:54,2:54,121,108,none,follow-up,,53.5,174.3,174.3
+Luís Montenegro,Luís Aguiar-Conraria,2:54,4:06,4:07,72,61,ok,follow-up,,174.3,246.3,247.3
+Luís Montenegro,Maria Castello Branco,4:07,8:06,8:24,239,225,ok,follow-up,,247.3,486.0,504.0
+Luís Montenegro,Pedro Brinca,8:24,22:09,25:22,825,366,none,main,,504.0,1328.6,1522.3
+Luís Montenegro,Miguel Santos Carrapatoso,25:22,26:05,26:06,42,31,none,follow-up,,1522.3,1564.7,1565.6
+Luís Montenegro,Maria Castello Branco,26:06,27:26,27:38,81,75,none,follow-up,,1565.6,1646.5,1658.3
+Luís Montenegro,Luís Aguiar-Conraria,27:38,28:42,30:53,64,58,none,follow-up,,1658.3,1721.9,1853.3
+Luís Montenegro,Pedro Brinca,30:53,31:26,31:26,32,23,none,follow-up,,1853.3,1885.7,1886.1
+Luís Montenegro,Miguel Santos Carrapatoso,31:26,33:55,34:30,149,122,none,main,,1886.1,2035.3,2069.6
+Luís Montenegro,Maria Castello Branco,34:30,40:25,40:50,355,314,none,main,,2069.6,2424.6,2450.0
+Luís Montenegro,Luís Aguiar-Conraria,40:50,43:32,43:43,162,136,ok,main,,2450.0,2612.0,2623.4
+Luís Montenegro,Pedro Brinca,43:43,45:58,46:58,134,67,ok,follow-up,,2623.4,2757.8,2817.6
+Luís Montenegro,Miguel Santos Carrapatoso,46:58,47:22,48:29,25,19,none,follow-up,,2817.6,2842.2,2909.0
+Carlos Moedas,Maria Castello Branco,48:29,53:19,53:19,290,251,ok,main,,2909.0,3199.0,3199.4
+Carlos Moedas,Luís Aguiar-Conraria,53:19,54:32,1:05:05,73,66,ok,main,,3199.4,3272.2,3904.8
+Carlos Moedas,Miguel Santos Carrapatoso,1:05:05,1:08:28,1:09:13,203,188,none,main,,3904.8,4107.6,4152.8
+Carlos Moedas,Pedro Brinca,1:09:13,1:09:20,1:09:20,7,4,none,follow-up,,4152.8,4160.0,4160.0
+Provedora de Justiça,Pedro Brinca,1:09:28,1:11:16,1:11:31,108,96,ok,main,,4168.0,4275.8,4291.2
+Provedora de Justiça,Luís Aguiar-Conraria,1:11:31,1:12:39,1:13:52,67,60,none,main,,4291.2,4358.6,4432.0
+Provedora de Justiça,Maria Castello Branco,1:13:52,1:14:44,1:15:53,52,49,none,follow-up,,4432.0,4484.0,4553.0

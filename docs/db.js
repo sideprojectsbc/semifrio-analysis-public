@@ -25,7 +25,7 @@ export const PEOPLE = [
   { key: 'carrapatoso',     name: 'Miguel Santos Carrapatoso', short: 'Carrapatoso',     role: 'Panelist',  color: '#a98bff', photo: 'carrapatoso.jpg',     moderator: false },
 ];
 
-export const EPISODE_IDS = [1, 2, 3, 4, 5, 6, 7];
+export const EPISODE_IDS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 export const FILES = ['episode.json', 'overlaps.csv', 'talk_time.csv', 'topics.csv', 'floor_events.csv', 'floor_slots.csv'];
 
 // Write a text value as an SQL string literal: O'Neil -> 'O''Neil'.
@@ -39,7 +39,7 @@ CREATE OR REPLACE TABLE people (key VARCHAR, name VARCHAR, short VARCHAR, ord IN
 INSERT INTO people VALUES
   ${peopleRows};
 
-CREATE OR REPLACE TABLE episodes (episode INTEGER, rtp_id VARCHAR, length_min DOUBLE, audio_file VARCHAR);
+CREATE OR REPLACE TABLE episodes (episode INTEGER, rtp_id VARCHAR, length_min DOUBLE, rate_min DOUBLE, audio_file VARCHAR);
 
 CREATE OR REPLACE TABLE overlap_events (
   episode INTEGER, seconds DOUBLE, time VARCHAR, starter VARCHAR, overlapped VARCHAR,
@@ -81,7 +81,7 @@ export async function loadEpisode(db, episode, files) {
     const j = JSON.parse(files['episode.json']);
     await db.query(`
 DELETE FROM episodes WHERE episode = ${ep};
-INSERT INTO episodes VALUES (${ep}, ${sqlString(j.rtp_id)}, ${Number(j.length_min)}, ${sqlString(j.audio_file)});`);
+INSERT INTO episodes VALUES (${ep}, ${sqlString(j.rtp_id)}, ${Number(j.length_min)}, ${Number(j.rate_min ?? j.length_min)}, ${sqlString(j.audio_file)});`);
   }
   if (files['overlaps.csv'] !== undefined) {
     const f = await register('overlaps.csv', files['overlaps.csv']);

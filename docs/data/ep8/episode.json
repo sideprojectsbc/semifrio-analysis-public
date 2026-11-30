@@ -1,0 +1,13 @@
+{
+ "episode": 8,
+ "rtp_id": "e969223",
+ "length_min": 76.41,
+ "rate_min": 59.64,
+ "excluded_min": 16.77,
+ "audio_file": "ep8_e969223_16k.wav",
+ "label_confidence": {
+  "confident_at": 80,
+  "speaking_time_confident_pct": 95.1,
+  "overlaps_confident_pct": 42.6
+ }
+}

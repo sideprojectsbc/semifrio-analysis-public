@@ -1,0 +1,18 @@
+﻿topic,owner,start,floor_end,end,floor_s,owner_speech_s,name_check,kind,handoff,start_s,floor_end_s,end_s
+Luís Montenegro,Luís Aguiar-Conraria,0:47,5:00,5:00,253,220,ok,main,,46.7,299.8,300.2
+Luís Montenegro,Maria Castello Branco,5:00,8:37,8:39,217,212,none,main,,300.2,517.0,519.3
+Luís Montenegro,Pedro Brinca,8:39,11:45,11:56,186,166,none,main,,519.3,705.3,716.1
+Luís Montenegro,Miguel Santos Carrapatoso,11:56,15:02,15:36,186,168,ok,main,,716.1,902.2,935.9
+André Ventura e José Luís Carneiro,Pedro Brinca,15:36,18:08,18:08,152,118,none,main,,935.9,1088.2,1088.2
+André Ventura e José Luís Carneiro,Luís Aguiar-Conraria,18:08,20:52,25:02,164,142,ok,main,,1088.2,1252.2,1501.8
+André Ventura e José Luís Carneiro,Miguel Santos Carrapatoso,25:02,32:10,32:14,428,281,ok,main,,1501.8,1930.0,1934.4
+André Ventura e José Luís Carneiro,Luís Aguiar-Conraria,32:14,33:56,33:56,102,87,ok,follow-up,,1934.4,2036.4,2036.4
+André Ventura e José Luís Carneiro,Maria Castello Branco,33:56,36:06,36:06,130,121,ok,main,,2036.4,2166.0,2166.0
+André Ventura e José Luís Carneiro,Miguel Santos Carrapatoso,36:06,38:15,38:15,129,112,ok,follow-up,,2166.0,2295.1,2295.1
+André Ventura e José Luís Carneiro,Pedro Brinca,38:15,38:44,39:18,29,23,ok,follow-up,,2295.1,2323.7,2358.3
+André Ventura e José Luís Carneiro,Maria Castello Branco,39:18,39:24,39:24,6,2,none,follow-up,,2358.3,2364.5,2364.5
+André Ventura e José Luís Carneiro,Pedro Brinca,39:24,40:12,40:21,47,32,none,follow-up,,2364.5,2411.6,2421.0
+José Pedro Aguiar-Branco,Luís Aguiar-Conraria,40:21,44:17,44:23,235,201,none,main,,2421.4,2656.5,2662.8
+José Pedro Aguiar-Branco,Miguel Santos Carrapatoso,44:23,46:36,46:39,133,128,ok,main,,2662.8,2795.7,2798.8
+José Pedro Aguiar-Branco,Luís Aguiar-Conraria,46:39,47:40,49:01,61,55,called Pedro Brinca,follow-up,,2798.8,2859.5,2940.9
+José Pedro Aguiar-Branco,Pedro Brinca,49:01,50:29,51:12,89,81,none,main,,2940.9,3029.4,3072.0

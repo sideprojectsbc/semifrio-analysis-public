@@ -1,0 +1,11 @@
+{
+ "episode": 9,
+ "rtp_id": "e970890",
+ "length_min": 51.17,
+ "audio_file": "ep9_e970890_16k.wav",
+ "label_confidence": {
+  "confident_at": 80,
+  "speaking_time_confident_pct": 92.0,
+  "overlaps_confident_pct": 30.2
+ }
+}
