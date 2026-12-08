@@ -1,0 +1,13 @@
+{
+ "episode": 10,
+ "rtp_id": "e972406",
+ "length_min": 54.95,
+ "rate_min": 54.95,
+ "excluded_min": 0.0,
+ "audio_file": "ep10_e972406_16k.wav",
+ "label_confidence": {
+  "confident_at": 80,
+  "speaking_time_confident_pct": 95.5,
+  "overlaps_confident_pct": 32.6
+ }
+}

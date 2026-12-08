@@ -1,0 +1,20 @@
+﻿topic,owner,start,floor_end,end,floor_s,owner_speech_s,name_check,kind,handoff,start_s,floor_end_s,end_s
+António José Seguro,Miguel Santos Carrapatoso,0:35,3:50,3:50,195,175,ok,main,,34.7,229.9,230.4
+António José Seguro,Luís Aguiar-Conraria,3:50,6:30,6:31,160,151,ok,follow-up,,230.4,390.1,391.1
+António José Seguro,Pedro Brinca,6:31,9:10,9:10,159,153,ok,main,,391.1,550.0,550.4
+António José Seguro,Maria Castello Branco,9:10,14:07,14:07,296,284,none,main,,550.4,846.6,846.6
+António José Seguro,Miguel Santos Carrapatoso,14:07,16:24,16:45,137,113,none,follow-up,,846.6,983.7,1005.0
+António José Seguro,Luís Aguiar-Conraria,16:45,20:28,20:28,223,172,ok,main,,1005.0,1228.2,1228.4
+António José Seguro,Pedro Brinca,20:28,22:30,22:30,122,101,ok,follow-up,,1228.4,1350.0,1350.0
+André Ventura,Maria Castello Branco,22:30,27:04,27:04,274,241,ok,main,,1350.3,1623.9,1623.9
+André Ventura,Miguel Santos Carrapatoso,27:04,30:09,30:10,185,176,ok,main,,1623.9,1809.0,1809.6
+André Ventura,Luís Aguiar-Conraria,30:10,33:22,33:22,193,182,ok,main,,1809.6,2002.4,2002.5
+André Ventura,Pedro Brinca,33:22,35:57,36:28,154,132,ok,main,,2002.5,2156.8,2188.0
+Feijóo e Abascal,Miguel Santos Carrapatoso,36:28,39:25,39:38,177,154,ok,main,,2188.1,2364.7,2378.2
+Feijóo e Abascal,Maria Castello Branco,39:38,43:19,43:22,221,212,ok,main,,2378.2,2599.1,2601.6
+Feijóo e Abascal,Pedro Brinca,43:22,45:38,46:41,137,132,none,main,,2601.6,2738.3,2800.8
+Feijóo e Abascal,Luís Aguiar-Conraria,46:41,50:25,50:41,224,220,none,main,,2800.8,3025.3,3040.6
+Feijóo e Abascal,Miguel Santos Carrapatoso,50:41,51:45,51:45,64,61,none,follow-up,,3040.6,3104.8,3104.8
+Feijóo e Abascal,Maria Castello Branco,51:45,52:42,52:42,57,53,none,follow-up,,3104.8,3161.7,3161.8
+Feijóo e Abascal,Pedro Brinca,52:42,53:30,53:36,48,38,ok,follow-up,,3161.8,3210.3,3216.1
+Feijóo e Abascal,Luís Aguiar-Conraria,53:36,54:16,54:16,40,37,none,follow-up,,3216.1,3256.0,3256.0
